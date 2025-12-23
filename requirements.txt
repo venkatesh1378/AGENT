@@ -1,0 +1,15 @@
+flask
+streamlit
+langchain
+openai
+numpy
+pandas
+scikit-learn
+python-dotenv
+langchain-google-genai
+pypdf
+langchain-core
+langchain-community
+langchain-huggingface
+ huggingface_hub
+ langchain-openai
